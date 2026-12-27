@@ -9,7 +9,7 @@
 
 ## Groepsbeschrijving
 
-Snelle pictogrammen verschijnen in panelen in het Startdashboard om eenvoudige visuele toegang te bieden tot Joomla-functies als alternatief voor het gebruik van de beheerdersmenu's. Sommige van de Snelle pictogrammen verkrijgen extra informatie na de eerste weergave. De plugins worden gebruikt om die extra informatie te verkrijgen. Bijvoorbeeld, dit is het Updatecontroles-paneel dat toont dat er twee Extensie-updates beschikbaar zijn.
+Snelle pictogrammen verschijnen in panelen in het Startdashboard om eenvoudige visuele toegang te bieden tot Joomla-functies als alternatief voor het gebruik van de beheerdersmenu's. Sommige van de Snelle pictogrammen verkrijgen extra informatie na de eerste weergave. De plugins worden gebruikt om die extra informatie te verkrijgen. Dit is bijvoorbeeld het meldingenpaneel, dat toont dat er drie extensie-updates beschikbaar zijn, waarvan twee beveiligingsupdates.
 
 ![Home dashboard updatecontroles paneel](../../../nl/images/plugins/plugin-group-quickicon/01-notifications-module.png)
 
@@ -18,6 +18,8 @@ Als je de pagina zorgvuldig laadt of herlaadt, zul je zien dat de pictogrammen v
 ### Snelle pictogram - Joomla! Extensies Updates Melding
 
 Controleert op updates van je geïnstalleerde externe extensies en stelt je hiervan op de hoogte wanneer je de Startdashboard-pagina bezoekt.
+
+Vanaf Joomla 5.4.9 en 6.2 noemt de melding ook elke extensie met een beveiligingsupdate.
 
 - **Groep** De groep van deze plugin (deze waarde wordt vergeleken met de groep die wordt gebruikt in Snelle pictogrammen modules om pictogrammen in te voegen).
 
