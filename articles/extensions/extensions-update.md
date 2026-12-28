@@ -32,6 +32,17 @@ Sommige elementen van deze pagina worden behandeld in afzonderlijke Hulp-artikel
 
 ![Extensies bijgewerkte lijst](../../../nl/images/extensions/extensions-update/01-update-list.png)
 
+## Beveiligingsupdates
+
+Vanaf Joomla 5.4.9 en 6.2 laat een label onder de naam zien dat een update een beveiligingsprobleem oplost, en hoe ernstig dat probleem is:
+
+- **Critical** (kritiek) of **High** (hoog): een rood label. Installeer de update zo snel mogelijk.
+- **Medium** (gemiddeld) of **Laag**: een oranje label.
+
+Het label toont het ernstigste probleem dat is opgelost sinds de versie die je hebt geïnstalleerd. Dat kan een probleem zijn dat in een eerdere versie is opgelost dan de versie die nu beschikbaar is.
+
+De ontwikkelaar van de extensie levert deze informatie. Ook een update zonder label kan een beveiligingsprobleem oplossen.
+
 ## Tips
 
 - Alleen extensies die het Joomla! updatesysteem ondersteunen zullen

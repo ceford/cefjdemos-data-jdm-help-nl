@@ -65,6 +65,12 @@ het Plus-symbool, linkt naar het formulier om een nieuw item te maken.
   van de Joomla Backend. Hier kunnen veel opties worden gewijzigd, waaronder, maar 
   niet beperkt tot tijdzone, taal, serverconfiguratie, sessie-instellingen en metadata.
 
+#### Meldingenpaneel
+
+Toont of iets je aandacht nodig heeft, zoals updates, gewijzigde overrides of dringende privacyverzoeken. Groen betekent dat alles in orde is. Oranje of rood betekent dat je even moet kijken: selecteer de melding om naar de juiste pagina te gaan.
+
+De melding voor extensies is rood als er updates zijn. Vanaf Joomla 5.4.9 en 6.2 noemt deze ook elke extensie met een beveiligingsupdate. Installeer die updates eerst.
+
 ## Tips
 
 Toegang vanaf andere pagina's: selecteer het Joomla-logo.
